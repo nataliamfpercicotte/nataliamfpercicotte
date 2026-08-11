@@ -35,6 +35,7 @@ Tecnologias Python • Selenium • Pytest • POM • Git
 💡 Meu objetivo é contribuir para o desenvolvimento de produtos confiáveis, oferecendo qualidade desde as primeiras etapas do processo e aprendendo continuamente como QA.
 
 📫 Contato
+
 📧 nmpercicotte@gmail.com
 
 💼 LinkedIn: https://www.linkedin.com/in/nat%C3%A1lia-percicotte-dos-santos/

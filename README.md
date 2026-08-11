@@ -11,6 +11,7 @@ Atualmente estou aprofundando meus conhecimentos em automação de testes e cons
 🚀 Tecnologias e Ferramentas: Python, Selenium WebDriver, PyTest, Postman, SQL, Jira, Git & GitHub, Figma, VS Code, DevTools.
 
 📂 Projetos
+
 🚖 Urban Scooter
 Projeto completo de QA envolvendo testes Web e API.
 
